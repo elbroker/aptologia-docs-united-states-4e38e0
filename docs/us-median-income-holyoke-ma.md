@@ -1,0 +1,13 @@
+# Holyoke, MA Median Household Income: $53,605
+
+> The median household in Holyoke, MA makes $53,605 a year, 48% less than in Massachusetts. Typical rent takes 23% of it.
+
+## Highlights
+
+1. The median household in Holyoke, MA makes $53,605 a year, 48% less than in Massachusetts. Typical rent takes 23% of it.
+2. What is the median household income in Holyoke, MA? $53,605 a year, or $4,467 a month.
+3. What income do you need to rent in Holyoke? About $40,840 a year for the typical rent of $1,021, if rent is 30% of income.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/median-income/holyoke-ma](https://www.aptologia.com/us/median-income/holyoke-ma)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
